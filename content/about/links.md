@@ -31,6 +31,12 @@ aside: false
       link: 'https://ygjc.cc/'
     },
     {
+      icon: 'https://wangpanso.top/static/brand/favicon-192.png',
+      name: '网盘搜',
+      desc: '影视网盘资源搜索，广播剧 14000+ 部',
+      link: 'https://wangpanso.top/'
+    },
+    {
       icon: { icon: 'simple-icons:github', color: '#181717' },
       name: '影迷漫游 GitHub',
       desc: '关注我们的开源项目进度',
